@@ -18,6 +18,8 @@ Beyond uncovering insights, I am passionate about bringing ideas to life. Combin
 * **主修：** 廣告學系 (Department of Advertising, AD)
 * **雙主修：** 數位內容與科技學士學位學程 (Digital Contents & Technologies, DCT)
 
+🔗 **Personal Website:** [fengyenchia.com](https://fengyenchia.com)
+
 ---
 
 ### 💻 Tech & Design Stack
@@ -27,6 +29,7 @@ Beyond uncovering insights, I am passionate about bringing ideas to life. Combin
 [![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![React.js](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
@@ -58,7 +61,17 @@ Beyond uncovering insights, I am passionate about bringing ideas to life. Combin
 
 ---
 
-### 📂 Featured Projects
+### 🚀 Featured Projects
+
+* **[Tiger Camera](https://github.com/fengyenchia/tiger-camera)** — 結合 ESP32-S3-CAM、手機後製與公開相簿的 DIY 相機。
+* **[Yen-Chia Portfolio](https://github.com/fengyenchia/fengyenchia-portfolio)** — 展示網頁開發、互動設計、視覺設計、展覽與 3D 作品的個人作品集網站。
+* **[Sinking Values](https://github.com/fengyenchia/sinking_values)** — 以沉浸式心理測驗探索個人價值觀，並使用 Gemini 生成分析結果。
+* **[Blender Portfolio](https://github.com/fengyenchia/blender-portfolio-website)** — 以 MDX 整理 Computer Animation 課程作品、製作過程與素材。
+* **[p5.js Project Archive](https://github.com/fengyenchia/p5-project-archive)** — 集中展示生成藝術作品，並提供建立新專案的工具與共用函式庫。
+
+---
+
+### 📂 P5.js Projects
 * **[展覽主視覺](https://fengyenchia.github.io/NCCU-19201080/)** - p5.js作品
 * **[Endless](https://openprocessing.org/sketch/2785078)** - p5.js作品
 * **[Through the Window](https://openprocessing.org/sketch/2785679)** - p5.js作品
@@ -73,7 +86,7 @@ Beyond uncovering insights, I am passionate about bringing ideas to life. Combin
 <a href="mailto:yanjia20050504@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/fengyenchia/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/yenchia-feng" target="blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://114-2-web-112405033-hw1.vercel.app/about" target="blank"><img src="https://img.shields.io/badge/Portfolio-61DAFB?style=for-the-badge&logo=react&logoColor=black" /></a>
+<a href="https://fengyenchia.com" target="blank"><img src="https://img.shields.io/badge/Portfolio-61DAFB?style=for-the-badge&logo=react&logoColor=black" /></a>
 <a href="https://www.instagram.com/yenchia._.0504" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 <a href="https://x.com/fengyenchia" target="blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
 </p>
