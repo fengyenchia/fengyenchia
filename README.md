@@ -93,7 +93,7 @@ I also enjoy collaborating with people from diverse backgrounds, learning from t
   `Unity` `C#` `VR` `HCI` `LLM`  
   [Project Details](https://www.fengyenchia.com/hciProjects/pizzalab)
 
-- **[Tiger Camera](https://github.com/fengyenchia/tiger-camera)** — 結合 ESP32、實體快門、NFC 照片領取、手機後製與公開相簿的 DIY 相機。  
+- **[PipSnap](https://github.com/fengyenchia/PipSnap)** — 結合 ESP32、實體快門、NFC 照片領取、手機後製與公開相簿的 DIY 相機。  
   `ESP32` `C++` `NFC` `Hardware Prototyping`
 
 - **[Sinking Values](https://github.com/fengyenchia/sinking_values)** — 結合沉浸式敘事與 Gemini API 的互動心理測驗，透過情境選擇探索使用者的核心價值觀。  
